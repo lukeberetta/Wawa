@@ -87,27 +87,8 @@ export const site = {
   } as { id: string; text: string; href: string } | null,
   // Featured event on the home page, directly under the hero (and its
   // VisualArtsEvent node in the page schema). Set to null once it's over.
-  event: {
-    title: 'First Monoprint Exhibition',
-    artist: 'Cobus Joubert',
-    dates: 'Friday 27 – Sunday 29 November',
-    // Schema description only — the band itself stays to two lines of facts.
-    blurb:
-      'Twelve monoprints by Wawa founder Cobus Joubert.',
-    // ISO dates, for the schema node.
-    start: '2026-11-27',
-    end: '2026-11-29',
-    opens: '18:00', // Friday opening night
-    openingLine: 'Opening night Friday, 6pm',
-    venue: 'Studio Muse',
-    street: '136 Main Rd',
-    locality: 'Kalk Bay',
-    mapHref: 'https://www.google.com/maps/search/?api=1&query=Studio+Muse+136+Main+Rd+Kalk+Bay',
-    cta: 'Add to calendar',
-    // The scattered prints around the band are laid out in index.astro.
-    // Schema image stays the full poster (the file outlived the poster product).
-    image: '/img/product/monoprint-01.webp',
-  } as SiteEvent | null,
+  // Monoprint exhibition (27–29 Nov 2026) is over; see git history for the shape.
+  event: null as SiteEvent | null,
   // Methods the Yoco gateway offers on Shopify's checkout. Icons in
   // /public/payment are Shopify's open payment_icons set (activemerchant).
   payments: [
